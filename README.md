@@ -35,7 +35,7 @@ K-Means scored higher than GMM on NMI × stability (0.521 vs 0.426). The full re
 | `STARS_gradio.ipynb` | First Gradio prototype of the interface |
 | `gaia_valley_sample.csv` | The Gaia sample used for all results (18,085 stars before cleaning) |
 | `results_final.csv` | Final evaluation results that the report, slides and poster are based on |
-| `varible stars report final.pdf.pdf` | Project report |
+| `STARS_report_final.pdf` | Project report |
 | `variable stars presentation.pptx` | Presentation slides |
 | `STARS – Research poster (one page).pdf` | Project poster |
 

@@ -26,24 +26,23 @@ The project follows Ranaivomanana et al. (2025), *Unsupervised learning for vari
 
 \*HDBSCAN's internal metrics use only its non-noise stars (46.7% of stars were noise).
 
-K-Means scored higher than GMM on NMI × stability (0.521 vs 0.426). The full results table is in `results_final.csv`. Reported results come from that saved run; a fresh Gaia download may give slightly different numbers.
+K-Means scored higher than GMM on NMI × stability (0.521 vs 0.426). The full results table is in `results_final.csv`. The reported results come from that saved run. A fresh Gaia download may give slightly different numbers.
 
 ## Files
 | File | Description |
 |---|---|
-| `StarSplit(1).ipynb` | Complete implementation with outputs |
+| `StarSplit (1).ipynb` | Main notebook: complete implementation with outputs visible (data, features, models, evaluation, Streamlit interface) |
+| `STARS_gradio.ipynb` | First Gradio prototype of the interface |
 | `gaia_valley_sample.csv` | The Gaia sample used for all results (18,085 stars before cleaning) |
-| `results_final.csv` | Final evaluation results the report is based on |
-| `report/` | Project report (PDF) |
-| `slides/` | Presentation |
-| `poster/` | Project poster |
+| `results_final.csv` | Final evaluation results that the report, slides and poster are based on |
+| `varible stars report final.pdf.pdf` | Project report |
+| `variable stars presentation.pptx` | Presentation slides |
+| `STARS – Research poster (one page).pdf` | Project poster |
 
 ## How to run
-1. Open `StarSplit.ipynb` in Google Colab.
+1. Open `StarSplit (1).ipynb` in Google Colab.
 2. Upload `gaia_valley_sample.csv` to the Colab session files.
 3. Run all cells.
-
-The notebook includes a first Gradio prototype and the final Streamlit interface for exploring the clusters.
 
 ## Limitations
 Gaia labels come from Gaia's own classifier and are a reference, not ground truth. K = 7 was chosen partly because it matches the 7 Gaia classes. HDBSCAN leaves 46.7% of stars as noise.
